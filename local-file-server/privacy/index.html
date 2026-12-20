@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local File Server privacy policy</title>
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#1b1a1f;--soft:#55505e;--line:#e3dfe8;--accent:#6650a4;--box:#f3f3f8;--fill:#fff1b8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:clamp(24px,4vw,40px) max(20px,env(safe-area-inset-left,0px)) 64px}
+h1{font-size:clamp(32px,6vw,44px);line-height:1.08;margin:0 0 10px;letter-spacing:-.01em}
+h2{font-size:22px;line-height:1.25;margin:44px 0 10px}
+h3{font-size:17px;margin:24px 0 6px}
+p,ul{margin:0 0 14px}
+ul{padding-left:22px}
+li{margin-bottom:6px}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+.meta{color:var(--soft);margin:0 0 28px}
+.summary{background:var(--box);border-radius:14px;padding:20px 22px;margin:0 0 8px}
+.summary h2{margin:0 0 10px;font-size:19px}
+.summary ul{margin:0}
+.fill{background:var(--fill);padding:0 4px;border-radius:4px}
+.toc{margin:24px 0 0;border:1px solid var(--line);border-radius:12px}
+.toc summary{display:flex;align-items:center;gap:12px;padding:16px 20px;cursor:pointer;list-style:none;user-select:none;border-radius:12px}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary b{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.toc summary small{font-size:14px;color:var(--soft)}
+.toc summary::after{content:"";margin-left:auto;width:6px;height:6px;border-right:1.5px solid var(--soft);border-bottom:1.5px solid var(--soft);transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.toc[open] summary::after{transform:translateY(1px) rotate(-135deg)}
+.toc summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.toc[open] summary{border-bottom:1px solid var(--line);border-radius:12px 12px 0 0}
+.toc ol{list-style:none;margin:0;padding:6px 20px 8px;counter-reset:toc}
+.toc li{counter-increment:toc;border-bottom:1px solid var(--line)}
+.toc li:last-child{border-bottom:0}
+.toc a{display:flex;align-items:baseline;gap:14px;padding:10px 0;color:var(--ink);text-decoration:none}
+.toc a::before{content:counter(toc,decimal-leading-zero);min-width:1.4em;font-size:13px;font-weight:600;color:var(--soft);font-variant-numeric:tabular-nums}
+.toc a:hover{color:var(--accent)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin:6px 0 16px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border:1px solid var(--line)}
+th{font-weight:600;background:var(--box)}
+.site-nav{border-bottom:1px solid var(--line)}
+.site-nav a{display:flex;justify-content:center;align-items:center;height:72px;line-height:0}
+.site-nav img{height:38px;width:auto}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack,.stack tbody{display:block}.stack tr{display:grid;padding:10px 14px;margin-bottom:10px;border:1px solid var(--line);border-radius:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;font-weight:600;white-space:normal}}
+</style>
+</head>
+<body>
+<header class="site-nav"><a href="/"><img src="/assets/ayakalabs-logo.png" width="720" height="219" alt="Ayaka Labs"></a></header>
+<main>
+<h1>Privacy policy</h1>
+<p class="meta">Local File Server for Android · Effective 20 December 2026</p>
+
+<section class="summary" aria-labelledby="summary">
+<h2 id="summary">In short</h2>
+<ul>
+<li>Your files go straight between your own devices on your network. They are never uploaded to us or to the internet.</li>
+<li>The app has no accounts and we run no servers of our own. To fix crashes and see how the app is used, it sends crash reports and basic usage statistics to Google Firebase. These never include your files, file or folder names, logins or the addresses of your devices.</li>
+<li>The free version shows ads from Google AdMob. Google collects some data to show them, as explained below. Pro removes the ads, and the ads code doesn't run at all.</li>
+<li>Purchases are handled entirely by Google Play.</li>
+</ul>
+</section>
+
+<nav aria-label="Contents">
+<details class="toc">
+<summary><b>Contents</b><small>13 items</small></summary>
+<ol>
+<li><a href="#who">Who we are</a></li>
+<li><a href="#files">Your files</a></li>
+<li><a href="#phone">Stored on your phone</a></li>
+<li><a href="#network">On your network</a></li>
+<li><a href="#stats">Crash reports and usage statistics</a></li>
+<li><a href="#ads">Ads</a></li>
+<li><a href="#purchases">Purchases</a></li>
+<li><a href="#backup">Backups</a></li>
+<li><a href="#permissions">Permissions</a></li>
+<li><a href="#children">Children</a></li>
+<li><a href="#control">Your choices</a></li>
+<li><a href="#changes">Changes</a></li>
+<li><a href="#contact">Contact</a></li>
+</ol>
+</details>
+</nav>
+
+<h2 id="who">Who we are</h2>
+<p>Local File Server (the "app") is made by Ayaka Labs ("we", "us"). This policy explains what information the app handles and where it goes. It applies to the app as published on Google Play under that developer name.</p>
+
+<h2 id="files">Your files stay on your network</h2>
+<p>The app turns your phone or tablet into a file server on your local network (Wi-Fi, your phone's hotspot or Ethernet). Other devices connect to it directly, with an FTP app or, with Pro, a web browser.</p>
+<ul>
+<li>Files are sent directly between your phone and the devices that connect to it. They never pass through our servers or any cloud service.</li>
+<li>Only the folder you choose to share can be reached. You can stop sharing, or make it read-only, at any time.</li>
+<li>We never see your files, their names or what you do with them.</li>
+</ul>
+
+<h2 id="phone">What the app stores on your phone</h2>
+<p>The app keeps the following on your device only. None of it is sent to us.</p>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>What</th><th>Why</th><th>Kept until</th></tr></thead>
+<tbody>
+<tr><td data-l="What">Server username and password</td><td data-l="Why">So other devices can sign in. The password is encrypted with a key held in Android's secure Keystore.</td><td data-l="Kept until">You change it or uninstall the app</td></tr>
+<tr><td data-l="What">Settings and the folder you shared</td><td data-l="Why">To remember your choices, such as ports, encryption, read-only mode and theme.</td><td data-l="Kept until">You change them or uninstall the app</td></tr>
+<tr><td data-l="What">Transfer history</td><td data-l="Why">Shows recent files sent and received: file name, size, time, and the local network address of the other device. Up to the last 500 transfers.</td><td data-l="Kept until">You turn history off (which deletes it) or uninstall the app</td></tr>
+<tr><td data-l="What">Always-allowed devices</td><td data-l="Why">If you turn on "Approve new devices" and choose to always allow a device: its local network address and a short label such as "Chrome on Windows".</td><td data-l="Kept until">You remove the device or uninstall the app</td></tr>
+<tr><td data-l="What">Connected devices</td><td data-l="Why">Shows who is connected right now and transfers in progress.</td><td data-l="Kept until">The server stops (kept in memory only)</td></tr>
+<tr><td data-l="What">Pro status</td><td data-l="Why">Whether you bought Pro or have a trial running, and when the trial ends.</td><td data-l="Kept until">You uninstall the app</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="network">What travels between your devices</h2>
+<p>When another device connects, the following passes between it and your phone over your local network:</p>
+<ul>
+<li>The username and password used to sign in.</li>
+<li>Lists of files and folders in the shared folder (names, sizes and dates), the phone's free storage space, and the files you open, download or upload.</li>
+<li>The other device's local network address, and, for web browsers, the browser's description of itself (for example "Chrome on Windows"), which the app uses only to label the device on your screen.</li>
+</ul>
+<p><strong>Encryption is optional.</strong> With "Encrypt connections" on, this traffic is encrypted (FTPS for FTP apps, HTTPS for browsers). With it off, which is the default, it is sent unencrypted, and other people on the same network could see it. Use the server only on networks you trust, or turn encryption on in Settings.</p>
+<p>The app does not collect the hardware (MAC) address, name or any identifier of devices that connect to it.</p>
+
+<h2 id="stats">Crash reports and usage statistics</h2>
+<p>The app uses two services from <strong>Google Firebase</strong>. They apply to everyone, with or without Pro.</p>
+<h3>Crash reports (Firebase Crashlytics)</h3>
+<p>If the app crashes, or the server fails to start for an unexpected reason, a report is sent so we can fix the problem. It contains:</p>
+<ul>
+<li>technical details of the error (which part of the app's code failed),</li>
+<li>the app version, device model, Android version, and the device's state at the time, such as free memory and storage,</li>
+<li>a random ID for this installation of the app, so reports from the same install can be grouped.</li>
+</ul>
+<p>The app never adds your files, file or folder names, logins or network addresses to these reports. Rarely, an error message produced by Android itself can include the name of a file the app was handling when it crashed.</p>
+<h3>Usage statistics (Google Analytics for Firebase)</h3>
+<p>To understand which features people use and improve the app, it records:</p>
+<ul>
+<li>basic app events that Google Analytics collects by default, such as when the app is first opened, used, updated or a purchase is made,</li>
+<li>a few events of our own: when the server starts (and whether browser access and encryption are on), when the Pro screen is opened and from where, and when a trial starts or Pro is bought,</li>
+<li>the device model, Android version, language, app version, and the approximate country or region, which Google works out from your IP address,</li>
+<li>a random ID for this installation of the app.</li>
+</ul>
+<p>Usage statistics don't use your advertising ID, and contain nothing about your files or the devices you connect.</p>
+<h3>Consent, storage and your choices</h3>
+<ul>
+<li>Where the law requires consent, such as in the European Economic Area, the UK and Switzerland, usage statistics are only stored if you agree in Google's consent form. You can change your answer any time under <strong>Settings › Privacy choices</strong>.</li>
+<li>Crash reports are sent to keep the app working, on the basis of our legitimate interest in fixing errors, and are kept for 90 days.</li>
+<li>Usage statistics linked to the installation ID are kept for 14 months. After that only totals remain, such as how many people started the server on a given day.</li>
+<li>Uninstalling the app or clearing its storage creates a new installation ID, so earlier reports and statistics can no longer be linked to your device.</li>
+</ul>
+<p>This data is processed by Google on our behalf, as described in the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2 id="ads">Ads in the free version</h2>
+<p>The free version shows ads from <strong>Google AdMob</strong>, including a banner and an optional video ad you can watch to try Pro for free. To show and measure ads and to prevent fraud, Google's ads code in the app may collect:</p>
+<ul>
+<li>your device's advertising ID,</li>
+<li>your IP address, and the approximate location that can be worked out from it,</li>
+<li>information about your device and the app, such as model, operating system version and language,</li>
+<li>how you interact with ads, such as views and taps, plus diagnostic data about ad loading.</li>
+</ul>
+<p>This data goes to Google, not to us. Google uses it as described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h3>Consent and your ad choices</h3>
+<ul>
+<li>Where the law requires it, such as in the European Economic Area, the UK and Switzerland, the app asks for your consent with Google's consent form before ads load, and you can change your answer any time under <strong>Settings › Privacy choices</strong> in the app.</li>
+<li>In US states with privacy laws, such as California, you can opt out of the sale or sharing of your data for ads under <strong>Settings › Privacy choices</strong> in the app.</li>
+<li>You can reset or delete your advertising ID, or opt out of personalized ads, in your phone's Android settings (usually Settings › Privacy › Ads, or Settings › Google › Ads).</li>
+<li>If you buy Pro, the ads code is not started at all. Where the law requires it, the consent form can still appear, because it also covers usage statistics.</li>
+</ul>
+
+<h2 id="purchases">Purchases</h2>
+<p>Pro is a one-time purchase made through <strong>Google Play</strong>. Google handles the payment and your payment details, under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and Google Play's terms. The app only receives confirmation of whether you have bought Pro. We don't receive your name, email address or payment details.</p>
+
+<h2 id="backup">Android backups</h2>
+<p>If backup is turned on for your Google account, Android may back up the app's settings, theme, Pro status and always-allowed devices to your Google account, so they can be restored on a new phone. Your server password and transfer history are left out of backups. Backups are stored by Google under your account, and you control them in your phone's settings.</p>
+
+<h2 id="permissions">Permissions the app uses</h2>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Permission</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td data-l="Permission">Network access, network and Wi-Fi state</td><td data-l="Used for">Running the server, finding the address other devices use to connect, and stopping when Wi-Fi disconnects. Also used by Google's ads, Firebase and Play billing code.</td></tr>
+<tr><td data-l="Permission">All files access (optional)</td><td data-l="Used for">Only if you choose to share all of your storage or a folder like Download. Otherwise the app uses only the folder you pick.</td></tr>
+<tr><td data-l="Permission">Notifications</td><td data-l="Used for">Showing that the server is running, asking you to approve new devices, and telling you when files arrive.</td></tr>
+<tr><td data-l="Permission">Foreground service and keeping the device awake</td><td data-l="Used for">Keeping the server running and transfers going while the screen is off.</td></tr>
+<tr><td data-l="Permission">Run at startup</td><td data-l="Used for">Starting the server after your phone restarts, if you turn that on (Pro).</td></tr>
+<tr><td data-l="Permission">Advertising ID</td><td data-l="Used for">Used by Google's ads code in the free version, as described above.</td></tr>
+</tbody>
+</table>
+</div>
+<p>The app does not ask for your location, contacts, camera, microphone or phone calls.</p>
+
+<h2 id="children">Children</h2>
+<p>The app is a general file-sharing tool and is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+
+<h2 id="control">Your choices and deleting data</h2>
+<ul>
+<li>Turn off transfer history in Settings to delete it, and remove always-allowed devices at any time.</li>
+<li>Clearing the app's storage or uninstalling the app deletes everything the app stored on your phone.</li>
+<li>We don't know who you are: crash reports and usage statistics are linked only to a random installation ID. To have them deleted, contact us; uninstalling the app or clearing its storage also starts a new ID. For data collected by Google for ads or purchases, use Google's controls at <a href="https://myaccount.google.com/data-and-privacy">myaccount.google.com/data-and-privacy</a> and your phone's ad settings.</li>
+</ul>
+
+<h2 id="changes">Changes to this policy</h2>
+<p>If the app changes in a way that affects this policy, we will update this page and its effective date.</p>
+
+<h2 id="contact">Contact</h2>
+<p>Questions about this policy or your privacy: <a href="mailto:ayakalabs8@gmail.com">ayakalabs8@gmail.com</a></p>
+
+</main>
+</body>
+</html>
