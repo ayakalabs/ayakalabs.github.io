@@ -74,7 +74,7 @@ th{font-weight:600;background:var(--box)}
 <li><a href="#files">Your files</a></li>
 <li><a href="#phone">Stored on your phone</a></li>
 <li><a href="#network">On your network</a></li>
-<li><a href="#stats">Crash reports, statistics and notifications</a></li>
+<li><a href="#stats">Crash reports, statistics, settings and notifications</a></li>
 <li><a href="#ads">Ads</a></li>
 <li><a href="#purchases">Purchases</a></li>
 <li><a href="#backup">Backups</a></li>
@@ -124,8 +124,8 @@ th{font-weight:600;background:var(--box)}
 <p><strong>Encryption is optional.</strong> With "Encrypt connections" on, this traffic is encrypted (FTPS for FTP apps, HTTPS for browsers). With it off, which is the default, it is sent unencrypted, and other people on the same network could see it. Use the server only on networks you trust, or turn encryption on in Settings.</p>
 <p>The app does not collect the hardware (MAC) address, name or any identifier of devices that connect to it.</p>
 
-<h2 id="stats">Crash reports, usage statistics and notifications</h2>
-<p>The app uses three services from <strong>Google Firebase</strong>. They apply to everyone, with or without Pro.</p>
+<h2 id="stats">Crash reports, usage statistics, settings and notifications</h2>
+<p>The app uses four services from <strong>Google Firebase</strong>. They apply to everyone, with or without Pro.</p>
 <h3>Crash reports (Firebase Crashlytics)</h3>
 <p>If the app crashes, or the server fails to start for an unexpected reason, a report is sent so we can fix the problem. It contains:</p>
 <ul>
@@ -139,11 +139,13 @@ th{font-weight:600;background:var(--box)}
 <ul>
 <li>basic app events that Google Analytics collects by default, such as when the app is first opened, used, updated or a purchase is made,</li>
 <li>a few events of our own: when the server starts (and whether browser access and encryption are on), when the Pro screen is opened and from where, and when a trial starts or Pro is bought,</li>
-<li>whether you use the free version, a Pro trial or Pro, so offers about Pro are only sent to people who don't have it,</li>
+<li>whether you use the free version, a Pro trial or Pro, so offers about Pro are only shown to people who don't have it,</li>
 <li>the device model, Android version, language, app version, and the approximate country or region, which Google works out from your IP address,</li>
 <li>a random ID for this installation of the app.</li>
 </ul>
 <p>Usage statistics don't use your advertising ID, and contain nothing about your files or the devices you connect.</p>
+<h3>App settings (Firebase Remote Config)</h3>
+<p>Some settings can be changed without updating the app, such as how long a Pro trial lasts, how many ads it takes, whether the free version shows a banner ad, and a note about a sale. The app downloads them from Firebase now and then, using the same random installation ID. Different groups can get different settings, chosen using the usage statistics above, such as country or whether you have Pro, or at random to compare two versions. Nothing about your files or devices is involved.</p>
 <h3>Notifications from us (Firebase Cloud Messaging)</h3>
 <p>Now and then we may send a notification about the app, such as news or a sale on Pro. To deliver them, Firebase gives this installation of the app a random messaging ID. It is used only to deliver notifications. Who gets a notification can be chosen using the usage statistics above, such as country, language or whether you have Pro. Without consent to usage statistics, you are only included in notifications sent to everyone.</p>
 <p>These notifications use their own <strong>Offers and news</strong> category. You can turn it off in your phone's notification settings for the app, without affecting the server's notifications.</p>
