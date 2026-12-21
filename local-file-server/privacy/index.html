@@ -54,13 +54,13 @@ th{font-weight:600;background:var(--box)}
 <header class="site-nav"><a href="/"><img src="/assets/ayakalabs-logo.png" width="720" height="219" alt="Ayaka Labs"></a></header>
 <main>
 <h1>Privacy policy</h1>
-<p class="meta">Local File Server for Android · Effective 20 December 2026</p>
+<p class="meta">Local File Server for Android · Effective 21 December 2026</p>
 
 <section class="summary" aria-labelledby="summary">
 <h2 id="summary">In short</h2>
 <ul>
 <li>Your files go straight between your own devices on your network. They are never uploaded to us or to the internet.</li>
-<li>The app has no accounts and we run no servers of our own. To fix crashes and see how the app is used, it sends crash reports and basic usage statistics to Google Firebase. These never include your files, file or folder names, logins or the addresses of your devices.</li>
+<li>The app has no accounts and we run no servers of our own. To fix crashes and see how the app is used, it sends crash reports and basic usage statistics to Google Firebase, which also delivers occasional notifications from us, such as a sale on Pro. None of this includes your files, file or folder names, logins or the addresses of your devices.</li>
 <li>The free version shows ads from Google AdMob. Google collects some data to show them, as explained below. Pro removes the ads, and the ads code doesn't run at all.</li>
 <li>Purchases are handled entirely by Google Play.</li>
 </ul>
@@ -74,7 +74,7 @@ th{font-weight:600;background:var(--box)}
 <li><a href="#files">Your files</a></li>
 <li><a href="#phone">Stored on your phone</a></li>
 <li><a href="#network">On your network</a></li>
-<li><a href="#stats">Crash reports and usage statistics</a></li>
+<li><a href="#stats">Crash reports, statistics and notifications</a></li>
 <li><a href="#ads">Ads</a></li>
 <li><a href="#purchases">Purchases</a></li>
 <li><a href="#backup">Backups</a></li>
@@ -124,8 +124,8 @@ th{font-weight:600;background:var(--box)}
 <p><strong>Encryption is optional.</strong> With "Encrypt connections" on, this traffic is encrypted (FTPS for FTP apps, HTTPS for browsers). With it off, which is the default, it is sent unencrypted, and other people on the same network could see it. Use the server only on networks you trust, or turn encryption on in Settings.</p>
 <p>The app does not collect the hardware (MAC) address, name or any identifier of devices that connect to it.</p>
 
-<h2 id="stats">Crash reports and usage statistics</h2>
-<p>The app uses two services from <strong>Google Firebase</strong>. They apply to everyone, with or without Pro.</p>
+<h2 id="stats">Crash reports, usage statistics and notifications</h2>
+<p>The app uses three services from <strong>Google Firebase</strong>. They apply to everyone, with or without Pro.</p>
 <h3>Crash reports (Firebase Crashlytics)</h3>
 <p>If the app crashes, or the server fails to start for an unexpected reason, a report is sent so we can fix the problem. It contains:</p>
 <ul>
@@ -139,10 +139,14 @@ th{font-weight:600;background:var(--box)}
 <ul>
 <li>basic app events that Google Analytics collects by default, such as when the app is first opened, used, updated or a purchase is made,</li>
 <li>a few events of our own: when the server starts (and whether browser access and encryption are on), when the Pro screen is opened and from where, and when a trial starts or Pro is bought,</li>
+<li>whether you use the free version, a Pro trial or Pro, so offers about Pro are only sent to people who don't have it,</li>
 <li>the device model, Android version, language, app version, and the approximate country or region, which Google works out from your IP address,</li>
 <li>a random ID for this installation of the app.</li>
 </ul>
 <p>Usage statistics don't use your advertising ID, and contain nothing about your files or the devices you connect.</p>
+<h3>Notifications from us (Firebase Cloud Messaging)</h3>
+<p>Now and then we may send a notification about the app, such as news or a sale on Pro. To deliver them, Firebase gives this installation of the app a random messaging ID. It is used only to deliver notifications. Who gets a notification can be chosen using the usage statistics above, such as country, language or whether you have Pro. Without consent to usage statistics, you are only included in notifications sent to everyone.</p>
+<p>These notifications use their own <strong>Offers and news</strong> category. You can turn it off in your phone's notification settings for the app, without affecting the server's notifications.</p>
 <h3>Consent, storage and your choices</h3>
 <ul>
 <li>Where the law requires consent, such as in the European Economic Area, the UK and Switzerland, usage statistics are only stored if you agree in Google's consent form. You can change your answer any time under <strong>Settings › Privacy choices</strong>.</li>
@@ -182,7 +186,7 @@ th{font-weight:600;background:var(--box)}
 <tbody>
 <tr><td data-l="Permission">Network access, network and Wi-Fi state</td><td data-l="Used for">Running the server, finding the address other devices use to connect, and stopping when Wi-Fi disconnects. Also used by Google's ads, Firebase and Play billing code.</td></tr>
 <tr><td data-l="Permission">All files access (optional)</td><td data-l="Used for">Only if you choose to share all of your storage or a folder like Download. Otherwise the app uses only the folder you pick.</td></tr>
-<tr><td data-l="Permission">Notifications</td><td data-l="Used for">Showing that the server is running, asking you to approve new devices, and telling you when files arrive.</td></tr>
+<tr><td data-l="Permission">Notifications</td><td data-l="Used for">Showing that the server is running, asking you to approve new devices, telling you when files arrive, and occasional offers and news from us (which you can turn off separately).</td></tr>
 <tr><td data-l="Permission">Foreground service and keeping the device awake</td><td data-l="Used for">Keeping the server running and transfers going while the screen is off.</td></tr>
 <tr><td data-l="Permission">Run at startup</td><td data-l="Used for">Starting the server after your phone restarts, if you turn that on (Pro).</td></tr>
 <tr><td data-l="Permission">Advertising ID</td><td data-l="Used for">Used by Google's ads code in the free version, as described above.</td></tr>
@@ -198,7 +202,8 @@ th{font-weight:600;background:var(--box)}
 <ul>
 <li>Turn off transfer history in Settings to delete it, and remove always-allowed devices at any time.</li>
 <li>Clearing the app's storage or uninstalling the app deletes everything the app stored on your phone.</li>
-<li>We don't know who you are: crash reports and usage statistics are linked only to a random installation ID. To have them deleted, contact us; uninstalling the app or clearing its storage also starts a new ID. For data collected by Google for ads or purchases, use Google's controls at <a href="https://myaccount.google.com/data-and-privacy">myaccount.google.com/data-and-privacy</a> and your phone's ad settings.</li>
+<li>Turn off the <strong>Offers and news</strong> notification category in your phone's settings to stop notifications from us.</li>
+<li>We don't know who you are: crash reports, usage statistics and the messaging ID are linked only to random IDs for this installation. To have them deleted, contact us; uninstalling the app or clearing its storage also starts a new ID. For data collected by Google for ads or purchases, use Google's controls at <a href="https://myaccount.google.com/data-and-privacy">myaccount.google.com/data-and-privacy</a> and your phone's ad settings.</li>
 </ul>
 
 <h2 id="changes">Changes to this policy</h2>
